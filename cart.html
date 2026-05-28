@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="cart-page">
+
+    <div class="cart-container">
+
+        <h1>Shopping Cart</h1>
+
+        <div id="cartItem"></div>
+
+        <button class="checkout-btn" onclick="goToCheckout()">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+<script>
+
+const product = JSON.parse(localStorage.getItem("cartProduct"));
+
+if(product){
+
+    const gst = Math.round(product.price * 0.10);
+    const total = product.price + gst;
+
+    document.getElementById("cartItem").innerHTML = `
+
+        <div class="cart-card">
+
+            <img src="${product.image}" class="cart-image">
+
+            <h2>${product.name}</h2>
+
+            <p class="price">Price: $${product.price}</p>
+
+            <p class="gst">GST: $${gst}</p>
+
+            <h3>Total: $${total}</h3>
+
+        </div>
+
+    `;
+}
+
+function goToCheckout(){
+
+    window.location.href = "checkout.html";
+}
+
+</script>
+
+</body>
+</html>

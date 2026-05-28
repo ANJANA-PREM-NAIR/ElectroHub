@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>ElectroHub Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <h1>ElectroHub</h1>
+
+    <h2>Welcome Back</h2>
+
+    <div class="login-options">
+
+        <button onclick="selectLogin('email')">
+            Login with Email
+        </button>
+
+        <button onclick="selectLogin('phone')">
+            Login with Phone
+        </button>
+
+    </div>
+
+    <input
+    type="text"
+    id="login-input"
+    placeholder="Enter Email">
+
+    <button class="continue-btn"
+    onclick="continueLogin()">
+
+        Continue
+
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

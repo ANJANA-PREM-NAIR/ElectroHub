@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ElectroHub Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h1>ElectroHub</h1>
+    </div>
+
+    <div class="hero">
+        <h2>Latest Electronics at Best Prices</h2>
+        <p>Shop smartphones, laptops, headphones and more.</p>
+    </div>
+
+    <div class="products-container">
+
+        <!-- PRODUCT 1 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500">
+            <h2>iPhone 15</h2>
+            <p>Latest Apple smartphone with powerful camera.</p>
+            <h3>$999</h3>
+
+            <button onclick='addToCart({
+                name:"iPhone 15",
+                price:999,
+                image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500"
+            })'>
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500">
+            <h2>MacBook Pro</h2>
+            <p>Powerful laptop for coding and productivity.</p>
+            <h3>$1999</h3>
+
+            <button onclick='addToCart({
+                name:"MacBook Pro",
+                price:1999,
+                image:"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
+            })'>
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500">
+            <h2>Headphones</h2>
+            <p>Wireless noise cancelling headphones.</p>
+            <h3>$199</h3>
+
+            <button onclick='addToCart({
+                name:"Headphones",
+                price:199,
+                image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+            })'>
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500">
+            <h2>Samsung Galaxy S24</h2>
+            <p>Premium Android smartphone.</p>
+            <h3>$899</h3>
+
+            <button onclick='addToCart({
+                name:"Samsung Galaxy S24",
+                price:899,
+                image:"https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500"
+            })'>
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- PRODUCT 5 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500">
+            <h2>Apple Watch</h2>
+            <p>Smartwatch with health tracking.</p>
+            <h3>$499</h3>
+
+            <button onclick='addToCart({
+                name:"Apple Watch",
+                price:499,
+                image:"https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500"
+            })'>
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- PRODUCT 6 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500">
+            <h2>iPad Air</h2>
+            <p>Lightweight tablet for study and entertainment.</p>
+            <h3>$799</h3>
+
+            <button onclick='addToCart({
+                name:"iPad Air",
+                price:799,
+                image:"https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500"
+            })'>
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+<script>
+
+function addToCart(product){
+
+    localStorage.setItem("cartProduct", JSON.stringify(product));
+
+    window.location.href = "cart.html";
+}
+
+</script>
+
+</body>
+</html>
